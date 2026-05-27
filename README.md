@@ -1,0 +1,1 @@
+# Effortless-Summer-Style-Discover-the-GC-Summer-Collection
